@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-flow"
+version = "0.2.0"
+description = "Flow matching, Feynman-Kac ground states, tensor networks and Euclidean path integrals"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipykernel"]
+
+[tool.setuptools.packages.find]
+include = ["quantum_flow*"]
